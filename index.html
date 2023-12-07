@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.css">
+</head>
+<body>
+    <section class="row">
+        <h1 class="header">Cumulative Result Cheaker</h1>
+        <div class="col-lg-6 col-12" id="firstDiv">
+            <img src="pexels-nataliya-vaitkevich-5982449.jpg" alt="" class="img1">
+            <img src="542-removebg-preview.png" alt="" class="img2">
+        </div>
+        <div class="col-lg-6 col-12 row h-100">
+            <div class="errorDiv" id="errorDiv">Spaces can not be empty!</div>
+            <div class="col-6 h-25" id="formDivs">
+                <input type="text" class="form-control form-contrl-sm my-3" placeholder="Enter student" autofocus id="studentName">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="English" required id="english">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="Mathematics" required id="math">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="Economic" required id="eco">
+            </div>
+            <div class="col-6 h-25" id="formDivs">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="Student Id" required id="studentId">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="Government" required id="gov">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="Literature" required id="lit">
+                <input type="number" class="form-control form-contrl-sm my-3" placeholder="CRS" required id="crs">
+            </div>
+            <div>
+                <button class="calButton" onclick="calc()">Calculate grade</button>
+            </div>
+            <div id="resultSection">
+                <p id="greetings"></p>
+                <p id="result"></p>
+                <p></p>
+            </div>
+ 
+        </div>
+    </section>
+
+    <script src="bootstrap.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: monospace;
+    background-color: rgb(201, 154, 245) !important;
+}
+
+.header{
+    font-weight: bold !important;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: red;
+}
+
+#firstDiv{
+    position: relative;
+    width: 450px;
+    height: 87vh;
+    overflow: hidden;
+}
+
+.img1{
+    width: 100% !important;
+    height: 100%;
+    position: absolute;
+    left: 0;
+}
+
+.img2{
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 110%;
+    height: 65%;
+    transform: rotate(-10deg);
+    backdrop-filter: blur(2.5px);
+}
+input{
+    border: 2px orangered solid !important;
+    background-color: rgb(215, 172, 255);
+}
+
+input::placeholder{
+    color: orangered !important;
+    font-family: monospace;
+}
+
+input:focus{
+    box-shadow: none !important;
+    border-top: 2px orange solid !important;
+    border-left: 2px orange solid !important;
+    border-right: 2px orange solid !important;
+    outline: 2px orange solid !important;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+body{
+    padding: 0px 150px;
+}
+
+.calButton{
+    border: 2px solid red;
+    height: 45px;
+    margin-left: 15px;
+    border-radius: 3px;
+    background: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    font-family: monospace;
+    width: 95% !important;
+    color: red;
+    
+}
+
+.calButton:hover{
+    background-color: red;
+    color: white;
+}
+
+#formDivs{
+    height: 15% !important;
+}
+
+.errorDiv{
+    background-color: rgb(255, 105, 50);
+    color: white;
+    font-weight: bold;
+    width: 60% !important;
+    margin-left: 20%;
+    border-radius: 5px;
+    text-align: center;
+    font-family: monospace;
+    display: none;
+    border-top: 2px orangered solid !important;
+    border-left: 2px orangered solid !important;
+    border-right: 2px orangered solid !important;
+    border-bottom: 2px red solid !important;
+    outline: 2px orangered solid !important;
+}
+
+#resultSection{
+    margin-top: 2em;
+    margin-left: 4%;
+    line-height: 12px;
+}
+
+#greetings{
+    font-size: 1.1em;
+    font-weight: 500;
+    color: red;
+}
+
+#result{
+    font-size: 1.2em;
+}
+@media screen and (max-width:600px) {
+    body{
+        padding: 3px;
+    }
+    .header{
+        font-size: 0.9em;
+    }
+    .img1{
+        height: 70vh;
+    }
+    .img2{
+        top: 42%;
+        width: 100%;
+    }
+    #firstDiv{
+        height: 70vh;
+        margin-bottom: 2em;
+    }
+}
